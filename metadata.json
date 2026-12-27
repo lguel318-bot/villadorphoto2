@@ -1,0 +1,6 @@
+{
+  "name": "Villardo Photo",
+  "description": "Estúdio de fotografia editorial especializado em casamentos, pré-wedding, celebrações íntimas e ensaios atemporais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

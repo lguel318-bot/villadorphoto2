@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-canvas: #EDE9E3;
+  --color-paper: #F4F1EC;
+  --color-stone: #E5E0D8;
+  --color-plaster: #DCD5CA;
+  --color-ink: #1F1D1A;
+  --color-ink-muted: #5C564E;
+  --color-obsidian: #1B1A18;
+  --color-hairline: rgba(31, 29, 26, 0.14);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+.writing-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle organic plaster texture for editorial stone surfaces */
+.plaster-surface {
+  background-color: #DCD4C7;
+  background-image:
+    radial-gradient(ellipse at 22% 18%, rgba(255, 252, 246, 0.55) 0%, transparent 56%),
+    radial-gradient(ellipse at 78% 82%, rgba(168, 154, 134, 0.25) 0%, transparent 60%),
+    linear-gradient(122deg, rgba(255, 255, 255, 0.24) 0%, transparent 34%, rgba(130, 118, 102, 0.10) 64%, transparent 100%);
+}
+
+/* Subtle diagonal window-shadow motif echoing the reference hero */
+.window-light-overlay {
+  background-image:
+    linear-gradient(126deg, transparent 18%, rgba(255, 250, 242, 0.22) 18.5%, rgba(255, 250, 242, 0.22) 34%, transparent 34.5%),
+    linear-gradient(126deg, transparent 42%, rgba(124, 112, 96, 0.08) 42.5%, rgba(124, 112, 96, 0.08) 61%, transparent 61.5%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
